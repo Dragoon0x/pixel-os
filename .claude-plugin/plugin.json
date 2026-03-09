@@ -1,0 +1,23 @@
+{
+  "name": "pixel-os",
+  "version": "1.0.0",
+  "description": "Interface aesthetics and visual polish. 1502 skills and 84 commands across modern aesthetics, landing pages, SaaS patterns, components, typography, color, spacing, motion, hero sections, full pages, responsive design, iconography, conversion design, and visual refinement.",
+  "author": "Dragoon0x \u2014 https://x.com/0xDragoon",
+  "license": "MIT",
+  "plugins": [
+    "px-aesthetics",
+    "px-landing",
+    "px-components",
+    "px-saas",
+    "px-typography",
+    "px-color",
+    "px-spacing",
+    "px-motion",
+    "px-polish",
+    "px-hero",
+    "px-pages",
+    "px-responsive",
+    "px-icons",
+    "px-conversion"
+  ]
+}

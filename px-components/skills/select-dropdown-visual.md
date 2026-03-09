@@ -1,0 +1,63 @@
+---
+id: select-dropdown-visual
+name: Select Dropdown Visual
+domain: px-components
+version: 1.0.0
+---
+# Select Dropdown Visual
+**Purpose:** Apply select dropdown visual with the precision and specificity that separates interfaces people tolerate from interfaces people love — where every visual choice is backed by a measurement, a reason, and a production-tested standard.
+
+## Why This Matters
+
+Components are where the design system lives or dies. Every button, card, input, table, and modal is a visual opinion — the border radius communicates personality, the shadow depth communicates hierarchy, the padding ratio communicates density. Consistent components create a coherent experience that users perceive as 'polished.' Inconsistent components create visual noise that users feel as friction even when they can't name it.
+
+For select dropdown visual specifically, this is one of the craft details that users can't name but absolutely feel. When it's handled with intention, the interface communicates quality. When it's defaulted, the interface feels generic — and generic interfaces don't build trust, don't convert, and don't retain.
+
+## The Specifications
+
+Card system: elevation Level 0 (border only, for lists), Level 1 (0 1px 3px rgba(0,0,0,0.1) — default), Level 2 (0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1) — hover/selected), Level 3 (0 10px 15px -3px rgba(0,0,0,0.1) — dragging). Padding: 16/20/24px. Radius: 8/12/16px. Image: full-width, object-fit: cover, consistent aspect ratio across grids. Hover: translateY(-2px) + shadow Level 2→3, 200ms ease.
+
+Input system: height 40px (default), 36px (compact), 48px (large). Border: 1px solid #D1D5DB (default), 1px #9CA3AF (hover), 2px primary (focus), 2px #DC2626 (error). Label: 14px medium, 4px gap above. Helper text: 12-13px #6B7280, 4px below. Error message: 12-13px #DC2626, 4px below, appears with fade animation. Placeholder: #9CA3AF. Focus ring: 2px ring, 2px offset, primary color at 30% opacity. Transitions: 150ms ease on border-color.
+
+## The Craft Technique
+
+The Component Consistency Audit: pull 5 instances of the same component from different screens. Do they look identical? Same padding, radius, shadow, type? If not, the system is leaking. The 200% Zoom Test: inspect at 200%. Borders crisp? Shadows smooth? Text aligned? Issues invisible at 100% are felt subconsciously. The State Coverage Audit: for every interactive component, verify all states are designed: default, hover, active, focus, disabled, loading, error, empty, selected. Missing states are missing craft.
+
+For select dropdown visual, apply this thinking by examining every instance in the product. Is each instance consistent with the system? Does each serve a clear purpose? Could a design reviewer point to any instance and say 'that's a default'? Every default is a missed opportunity for craft.
+
+## Implementation Process
+
+**Step 1: Audit.** Document every instance of select dropdown visual across the product. Screenshot them. Compare side by side. Where are the inconsistencies? Where does it deviate from the system?
+
+**Step 2: Define the standard.** Set exact values based on the specifications above and your product's visual language. Not ranges — exact values. Two designers should independently produce identical results from the standard.
+
+**Step 3: Tokenize.** Encode in design tokens (CSS custom properties for developers, Figma styles for designers). The standard should be applied through the system, not from memory. Memory drifts. Systems don't.
+
+**Step 4: Test in context.** Verify with real content (not lorem ipsum), in dark mode, at mobile size, at the product's density level, and with accessibility tools. A spec that only works on a clean artboard is not a spec — it's a theory.
+
+**Step 5: Document and govern.** Write down what, why, and where. Add to design system docs. When the standard evolves, update every instance — legacy inconsistencies compound faster than anyone expects.
+
+## Real-World Application
+
+**SaaS product:** select dropdown visual must work at high density without creating noise. Information is more important than aesthetics, but poor aesthetics make information harder to parse. Test with realistic data: 100 table rows, nested navigation, multiple KPI cards.
+
+**Marketing site:** select dropdown visual must serve conversion. Every visual choice either moves the visitor toward the CTA or distracts. Test: cover the CTA with your hand — does the visual hierarchy still guide the eye to where the CTA is?
+
+**Mobile app:** select dropdown visual must work at touch scale (44px targets, tighter spacing, same body text size). Every element competes for limited viewport — select dropdown visual must earn its pixels.
+
+**Design system:** select dropdown visual must be tokenized, documented, and governed. Token captures the value. Documentation explains why. Governance manages change. Without all three, the system decays.
+
+## Common Mistakes
+
+Mixing border-radius families (4px buttons + 16px cards + 8px inputs — pick one family and scale proportionally). Inconsistent shadow depths across the same component type. Hover states too subtle to detect or too dramatic for context. Disabled states that are invisible to low-vision users. Button padding that makes short labels look cramped and long labels look bloated — use minimum-width instead.
+
+For select dropdown visual specifically, the most common failure is inconsistency — handling it differently across screens. Every inconsistency cracks the interface's visual integrity, and users feel the accumulation even when they can't identify individual cracks.
+
+## Quality Benchmark
+
+Compare select dropdown visual in your interface to the same element in Linear, Stripe, Vercel, or Notion. Where does yours fall short? The gap between your implementation and best-in-class is the craft opportunity. The 200% zoom test reveals what's subconsciously felt at normal zoom.
+
+## When to use
+
+When select dropdown visual is pulling down the overall quality impression. When building or extending the design system. When a design review reveals inconsistency. When competitive analysis shows this as a differentiation gap.
+
